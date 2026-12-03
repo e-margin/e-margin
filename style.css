@@ -306,6 +306,17 @@ section {
   margin-top: 1.25rem;
 }
 
+.work-status {
+  display: inline-block;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-top: 1.25rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+}
+
 /* ── Skills ── */
 #skills {
   border-top: 1px solid var(--border);
